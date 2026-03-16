@@ -1,5 +1,7 @@
 import { useState } from "react";
 import '../src/index.css'
+import Success from "./Success"
+import { useNavigate } from "react-router-dom";
 
 export default function Login(){
     const [isData,setIsData] = useState({
@@ -8,6 +10,7 @@ export default function Login(){
         terms : false
     })
     const [isValid,setIsValid] = useState(false);
+    const navigate = useNavigate();
 
     const emailRegex = /\S+@\S+\.\S+/;
     const passwordRegex = /^(?=.*[A-Z])(?=.*[0-9]).{8,}$/;
@@ -64,7 +67,15 @@ export default function Login(){
 
     function handleSubmit(e){
         e.preventDefault();
-        setIsData(isData);
+        if (
+            isData.email === "enestest@gmail.com" &&
+            isData.password === "123Asd*/" &&
+            isData.terms
+            ) {
+            navigate("/success"); 
+            } else {
+            alert("Hatalı bilgiler veya şartlar kabul edilmedi!");
+        }
     }
     
     return(

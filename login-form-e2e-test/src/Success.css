@@ -1,0 +1,36 @@
+.success-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #27293d);
+  font-family: "Open Sans", sans-serif;
+}
+
+.success-card {
+  background-color: #2c2f48;
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  animation: fadeIn 0.5s ease;
+}
+
+.success-card h2 {
+  color: #ff9800;
+  margin-bottom: 15px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.success-card p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px);}
+  to { opacity: 1; transform: translateY(0);}
+}
