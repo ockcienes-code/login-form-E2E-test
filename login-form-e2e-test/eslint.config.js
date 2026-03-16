@@ -26,4 +26,11 @@ export default defineConfig([
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
     },
   },
+  {
+    files: ['cypress/**/*.cy.{js,jsx}'],
+    languageOptions: {
+      globals: { ...globals.browser, cy: 'readonly', describe: 'readonly', it: 'readonly', beforeEach: 'readonly', afterEach: 'readonly' },
+    },
+    rules: {},
+  }
 ])
